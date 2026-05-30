@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Drishti AI",
+    "slug": "drishti-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1120"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.drishti.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Drishti AI needs camera access for real-time object detection and OCR text reading to assist visually impaired users.",
+        "NSMicrophoneUsageDescription": "Drishti AI uses the microphone for voice commands and AI conversation.",
+        "NSLocationWhenInUseUsageDescription": "Drishti AI uses location for contextual navigation guidance and emergency location sharing."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1120"
+      },
+      "package": "com.drishti.ai",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Drishti AI needs camera access for real-time object detection and text reading."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Drishti AI uses location for navigation guidance and emergency assistance."
+        }
+      ]
+    ],
+    "scheme": "drishti",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
